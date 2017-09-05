@@ -3,6 +3,6 @@ body {
 }
 
 h1 {
-  color: #FFF;
+  color: Pink;
   font-family: 'Playfair Display', sans-serif;
 }
