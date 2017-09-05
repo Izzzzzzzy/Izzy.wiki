@@ -4,6 +4,19 @@
     <title>The Basics of Flying Engines</title>
   <style>
 <!-- CSS code goes here, or link to another file <link href="/style.css" type="text/css" rel="stylesheet"> -->
+h1 {
+  color: magenta;
+}
+h2, h3 {
+  color: magenta;
+p {
+  color: black;
+  font-size: 18px;
+}
+/*izzy is superior*/
+* {
+  font-family: Georgia;
+}
   </style>
   </head>
 <body>
